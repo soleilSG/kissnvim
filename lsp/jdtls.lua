@@ -1,5 +1,5 @@
 local home = os.getenv("HOME")
-local jdtls_path = home .. "/.local/share/jdtls"
+local jdtls_path = home .. "/.local/share/mise/installs/vfox-tinnet-vfox-jdtls/global"
 
 -- Resolve JDK path managed by mise-en-place
 local jdk_path = home .. "/.local/share/mise/installs/java/25"
